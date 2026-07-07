@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+editor/node_modules/
+
+# NW.js binaries and download cache
+nwjs-win/
+nwjs-linux/
+nwjs-mac/
+editor/nwjs-win/
+editor/nwjs-linux/
+editor/nwjs-mac/
+.nw-cache/
+editor/.nw-cache/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE/Editor files
+.vscode/
+.idea/
+.claude/
+*.swp
+*.swo
+*~
+
+# Log files
+*.log
+npm-debug.log*
+
+# Backup files
+*.backup
+*.bak
+*~
+
+# Temporary files
+tmp/
+temp/
+
+# Local templates and user data are intentionally omitted from source releases
+template/
+save/
+editor/save/
+
+# Build output directories
+dist/
+editor/dist/
+dist-editor/
+editor/dist-editor/
+INSPIRATION/
